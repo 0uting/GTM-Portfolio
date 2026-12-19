@@ -13,6 +13,8 @@ everything here is done on personal/dummy accounts — no work data.
 |---|---|---|
 | [HubSpot webhook app](projects/hubspot-webhook-app.md) | Project-based HubSpot app via CLI, live webhook subscriptions, debugging from empty logs to root cause | Done, Dec 2026 |
 | [Clay enrichment table](projects/clay-enrichment-table.md) | Firmographic enrichment of real UK companies, formula scoring, data-quality checks | Done, Dec 2026 |
+| [SQL foundations](projects/sql-foundations.md) | CRM-shaped practice data, filtering/grouping/joins, unaided capstone | Done, Dec 2026 |
+| [APIs and data plumbing](projects/apis-and-webhooks.md) | REST, auth, POST/PATCH, webhooks, errors/rate limits; quiz 7/8 | Done, Dec 2026 |
 | Agent outreach system | Real companies enriched/scored in Clay, synthetic contacts, AI-drafted outreach, write-back to HubSpot with dedupe/suppression, end-to-end dummy-inbox test | Planned |
 
 ## Skills in progress
