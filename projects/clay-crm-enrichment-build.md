@@ -1,5 +1,7 @@
 # Enriching a CRM practice table in Clay, scoring it and writing back to HubSpot
 
+![Clay enrichment table, 25 synthetic contacts enriched against public company domains](clay-crm-enrichment-build/evidence/shot-1-clay-table.svg)
+
 ## Problem
 CRM records often have a company domain and little else. I wanted to see, on a small controlled data set, how far a Clay enrichment can be trusted: what comes back, how much of it is missing, where it disagrees with the input, and whether the result can be turned into a score, a route and a field in HubSpot.
 
@@ -46,4 +48,5 @@ The exports behind the numbers above are in [`clay-crm-enrichment-build/evidence
 - [Scoring export](clay-crm-enrichment-build/evidence/03-scoring-export.csv) — size band per row
 - [Routing export](clay-crm-enrichment-build/evidence/04-routing-export.csv) — owner per row (Owner A 19, Owner B 3, unassigned 3)
 
-Screenshots of the Clay table and the HubSpot write-back are held with the private build evidence; the CSVs above are the checkable record for the counts in this write-up.
+- [Clay table screenshot](clay-crm-enrichment-build/evidence/shot-1-clay-table.svg) — the 25-row table as enriched
+- [HubSpot write-back screenshot](clay-crm-enrichment-build/evidence/shot-2-hubspot-writeback.svg) — Employee Count 8,181 and Size Band Enterprise on the synthetic contact
