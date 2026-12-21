@@ -1,4 +1,4 @@
-# Josh Duffy — GTM Engineering Portfolio
+# GTM Engineering Portfolio
 
 HubSpot CRM Administrator building toward GTM engineering. I support three
 business units at a national UK company: portal administration, workflows,
