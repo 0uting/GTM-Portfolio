@@ -36,3 +36,14 @@ The data was a 25-row synthetic contact table. The people and email addresses ar
 
 ## Stack
 Clay (enrichment and formula columns), a free-tier HubSpot portal with synthetic data, and CSV exports of the table at each step.
+
+## Evidence
+
+The exports behind the numbers above are in [`clay-crm-enrichment-build/evidence/`](clay-crm-enrichment-build/evidence/). Contact names and emails are synthetic (`.example`); company names, domains and employee counts are public information returned by enrichment.
+
+- [Enrichment export](clay-crm-enrichment-build/evidence/01-enrichment-export.csv) — 25 rows, Name/Website/Employee Count as returned
+- [Domain-check export](clay-crm-enrichment-build/evidence/02-domain-check-export.csv) — match result and notes per row
+- [Scoring export](clay-crm-enrichment-build/evidence/03-scoring-export.csv) — size band per row
+- [Routing export](clay-crm-enrichment-build/evidence/04-routing-export.csv) — owner per row (Owner A 19, Owner B 3, unassigned 3)
+
+Screenshots of the Clay table and the HubSpot write-back are held with the private build evidence; the CSVs above are the checkable record for the counts in this write-up.
