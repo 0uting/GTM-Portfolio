@@ -21,3 +21,10 @@ headcount.
   you plan to score on.
 
 **Stack:** Clay enrichment, formula columns, data-quality validation.
+
+## Evidence
+
+Working notes and artefacts behind this write-up:
+
+- [02-first-enrichment-table.md](clay-enrichment-table/evidence/02-first-enrichment-table.md)
+- [01-clay-101.md](clay-enrichment-table/evidence/01-clay-101.md)

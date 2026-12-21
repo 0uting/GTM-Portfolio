@@ -21,3 +21,10 @@ Installed via the Distribution tab, retested, and both event types arrived.
   silence, not an error.
 
 **Stack:** HubSpot CLI, project-based apps, webhooks, REST API.
+
+## Evidence
+
+Working notes and artefacts behind this write-up:
+
+- [05-webhooks.md](hubspot-webhook-app/evidence/05-webhooks.md)
+- [04-hubspot-cli-reference.md](hubspot-webhook-app/evidence/04-hubspot-cli-reference.md)

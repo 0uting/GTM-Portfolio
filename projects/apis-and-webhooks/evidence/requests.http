@@ -1,0 +1,55 @@
+### List 3 contacts
+GET https://api.hubapi.com/crm/v3/objects/contacts?limit=3&properties=firstname,email,lifecyclestage
+Authorization: Bearer {{$dotenv HUBSPOT_TOKEN}}
+Content-Type: application/json
+### Get 5 companies with name and industry properties
+GET https://api.hubapi.com/crm/v3/objects/companies?limit=5&properties=name,industry
+Authorization: Bearer {{$dotenv HUBSPOT_TOKEN}}
+Content-Type: application/json
+###
+POST https://api.hubapi.com/crm/v3/objects/contacts
+Authorization: Bearer {{$dotenv HUBSPOT_TOKEN}}
+Content-Type: application/json
+
+{
+  "properties": {
+    "firstname": "GTM",
+    "lastname": "Test",
+    "email": "gtmtest@example.com",
+    "lifecyclestage": "lead"
+  }
+}
+###
+PATCH https://api.hubapi.com/crm/v3/objects/contacts/958017148131
+Authorization: Bearer {{$dotenv HUBSPOT_TOKEN}}
+Content-Type: application/json
+
+{
+  "properties": {
+    "lifecyclestage": "customer"
+  }
+}
+###
+POST https://api.hubapi.com/crm/v3/objects/contacts
+Authorization: Bearer {{$dotenv HUBSPOT_TOKEN}}
+Content-Type: application/json
+
+{
+  "properties": {
+    "firstname": "Webhook",
+    "lastname": "Test2",
+    "email": "webhooktest2@example.com",
+    "lifecyclestage": "lead"
+  }
+}
+###
+PATCH https://api.hubapi.com/crm/v3/objects/contacts/12345
+Authorization: Bearer {{$dotenv HUBSPOT_TOKEN}}
+Content-Type: application/json
+
+{
+  "properties": {
+    "firstname": "GTM 2",
+    "lifecyclestage": "customer"
+  }
+}

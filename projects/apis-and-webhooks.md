@@ -17,3 +17,14 @@ handling. Closed with a scored quiz: 7/8.
   read the error body before retrying anything.
 
 **Stack:** REST APIs, HubSpot private apps and CLI, JSON, webhooks.
+
+## Evidence
+
+Working notes and artefacts behind this write-up:
+
+- [01-reading-json.md](apis-and-webhooks/evidence/01-reading-json.md)
+- [02-first-get-request.md](apis-and-webhooks/evidence/02-first-get-request.md)
+- [03-post-patch.md](apis-and-webhooks/evidence/03-post-patch.md)
+- [05-webhooks.md](apis-and-webhooks/evidence/05-webhooks.md)
+- [06-errors-rate-limits.md](apis-and-webhooks/evidence/06-errors-rate-limits.md)
+- [requests.http](apis-and-webhooks/evidence/requests.http)

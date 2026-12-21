@@ -19,3 +19,14 @@ filtering, joining, grouping and ordering.
 - Writing queries by hand, unaided, is what makes the syntax stick.
 
 **Stack:** SQL (SQLite-style practice data), CRM-shaped schema.
+
+## Evidence
+
+Working notes and artefacts behind this write-up:
+
+- [practice-data.sql](sql-foundations/evidence/practice-data.sql)
+- [01-filtering-where.md](sql-foundations/evidence/01-filtering-where.md)
+- [02-sorting-order-by.md](sql-foundations/evidence/02-sorting-order-by.md)
+- [03-grouping-counts.md](sql-foundations/evidence/03-grouping-counts.md)
+- [04-joins.md](sql-foundations/evidence/04-joins.md)
+- [progress.md](sql-foundations/evidence/progress.md)
